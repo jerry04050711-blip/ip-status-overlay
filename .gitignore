@@ -1,0 +1,32 @@
+# Signing secrets & certificates (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.mobileprovision
+*.cer
+
+# Build outputs & packages
+*.apk
+*.aab
+*.ipa
+build/
+.gradle/
+.kotlin/
+DerivedData/
+dist/
+
+# Logs, backups & test artifacts
+*.log
+*.xcresult
+.backup*
+screenshots/
+
+# IDE & OS metadata
+local.properties
+.idea/
+*.iml
+xcuserdata/
+*.xcuserstate
+.DS_Store
+Thumbs.db

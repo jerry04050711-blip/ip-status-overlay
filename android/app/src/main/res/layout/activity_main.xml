@@ -1,0 +1,82 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:id="@+id/content" android:orientation="vertical"
+        android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textAppearance="?attr/textAppearanceHeadline5" />
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:layout_marginBottom="12dp" app:cardCornerRadius="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="@string/status_heading" android:textAppearance="?attr/textAppearanceSubtitle1" />
+                <TextView android:id="@+id/status" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                    android:fontFamily="monospace" android:textIsSelectable="true" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/privacy" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/queryIp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/query_ip" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/queryGeo"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/query_geo" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/probeLatency"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/probe_latency" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/toggle"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/start" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/overlayPermission"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/overlay_permission" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/notificationPermission"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/notification_permission" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:labelFor="@+id/overlayStyle" android:text="@string/overlay_style" />
+        <Spinner android:id="@id/overlayStyle" android:layout_width="match_parent"
+            android:layout_height="48dp" android:contentDescription="@string/overlay_style" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/showPublicIp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/show_public" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/showConnInfo"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/show_conn" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/showLatency"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/show_latency" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/ipChangeAlert"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/alert" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:labelFor="@+id/ipInterval" android:text="@string/ip_interval" />
+        <Spinner android:id="@id/ipInterval" android:layout_width="match_parent"
+            android:layout_height="48dp" android:contentDescription="@string/ip_interval" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:labelFor="@+id/latencyInterval" android:text="@string/latency_interval" />
+        <Spinner android:id="@id/latencyInterval" android:layout_width="match_parent"
+            android:layout_height="48dp" android:contentDescription="@string/latency_interval" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:labelFor="@+id/textSize" android:text="@string/text_size" />
+        <Spinner android:id="@id/textSize" android:layout_width="match_parent"
+            android:layout_height="48dp" android:contentDescription="@string/text_size" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:labelFor="@+id/opacity" android:text="@string/opacity" />
+        <SeekBar android:id="@id/opacity" android:layout_width="match_parent" android:layout_height="48dp"
+            android:max="60" android:contentDescription="@string/opacity" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/help" android:layout_marginTop="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="@string/history" android:textAppearance="?attr/textAppearanceHeadline6" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/clearHistory"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/clear_history" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/reveal"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/reveal" />
+        <TextView android:id="@+id/history" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textIsSelectable="true" android:paddingBottom="24dp" />
+    </LinearLayout>
+</ScrollView>

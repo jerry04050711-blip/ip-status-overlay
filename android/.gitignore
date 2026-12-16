@@ -1,0 +1,13 @@
+build/
+app/build/
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+.DS_Store
+*.log
+*.apk
+*.aab
+signing/*
+!signing/keystore.properties.example

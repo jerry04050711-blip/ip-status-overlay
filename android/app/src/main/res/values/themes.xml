@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.IpMonitor" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#247D73</item>
+        <item name="colorSecondary">#45B6A6</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <color name="icon_background">#16332F</color>
+</resources>
